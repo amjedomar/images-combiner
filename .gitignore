@@ -1,0 +1,30 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# env files
+.env*
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/
+
+# logs
+npm-debug.log*
+
+# never commit images: they may contain sensitive documents
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+*.tif
+*.tiff
+*.heic
